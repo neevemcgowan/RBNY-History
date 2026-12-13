@@ -8,55 +8,55 @@ const rows = [
   [
     "2000",
     "First Division Title",
-    "The MetroStars win their first Eastern Division title, marking a major milestone in the club's young history.",
+    "The MetroStars win their first Eastern Division title.",
     "images/2000-milestone.webp"
   ],
   [
     "2003",
     "A New Badge",
-    "The MetroStars replace their original logo with a more traditional football crest, marking the beginning of a new chapter.",
+    "The MetroStars replace their original logo with a more traditional football crest.",
     "images/2003-milestone.webp"
   ],
   [
     "2006",
     "A New Era",
-    "Red Bull buys the MetroStars, rebranding the club as the New York Red Bulls with a new crest and identity.",
+    "Red Bull GmbH buys the MetroStars in March 2006, rebranding the club as the New York Red Bulls with a new crest and identity.",
     "images/2006-milestone.webp"
   ],
   [
     "2010",
     "A New Home",
-    "The New York Red Bulls move into their new home, Red Bull Arena, in Harrison, New Jersey, and welcome international football legend Thierry Henry to the club.",
+    "The New York Red Bulls move into their new home, Red Bull Arena, in Harrison, New Jersey, and sign football legend Thierry Henry.",
     "images/2010-milestone.webp"
   ],
   [
     "2013",
     "First Silverware",
-    "The New York Red Bulls win their first Supporters' Shield, finishing the season with the best record in the league.",
+    "The New York Red Bulls win their first Supporters' Shield and finish the season with the best record in the league.",
     "images/2013-milestone.webp"
   ],
   [
     "2015",
     "Second Shield",
-    "The New York Red Bulls win their second supporters shield",
+    "The New York Red Bulls win their second Supporters' Shield",
     "images/2015-milestone.webp"
   ],
   [
     "2018",
     "Breaking Records",
-    "The Red Bulls win their third Supporters' Shield and set a new record for highest points in a single season with 71 points.",
+    "The Red Bulls win their third Supporters' Shield and set a record for highest points in a single season with 71 points.",
     "images/2018-milestone.webp"
   ],
   [
     "2024",
     "Conference Champions",
-    "The Red Bulls are crowned Eastern Conference champions, reaching their first MLS Cup final since 2008.",
+    "The Red Bulls become Eastern Conference champions, reaching their first MLS Cup final since 2008.",
     "images/2024-milestone.webp"
   ],
   [
     "2026",
     "30 Years of History",
-    "From the MetroStars to Red Bull New York, three decades of football, memories and generations of supporters continue to shape our club’s identity.",
+    "The club celebrates its 30th anniversary and looks forward to the players, supporters and moments that the years to come will bring.",
     "images/2026-milestone.webp"
   ]
 ];

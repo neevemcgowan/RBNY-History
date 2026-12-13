@@ -63,8 +63,7 @@ const rows = [
 
 const extras = {
   "1996": "images/1996-extra.png",
-  "2003": "images/2003-extra.png",
-  "2010": "images/2010-extra.webp"
+  "2003": "images/2003-extra.png"
 };
 
 let selected=0,current=0;const track=document.getElementById('track');const buttons=rows.map((r,i)=>{let b=document.createElement('button');b.className='pin';b.innerHTML='<span class="dot"></span>'+r[0];b.setAttribute('aria-label',r[0]+' '+r[1]);b.addEventListener('click',()=>{selected=i;show(i)});b.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();buttons[Math.max(0,Math.min(rows.length-1,i+(e.key==='ArrowRight'?1:-1)))].focus()}});track.append(b);return b});function show(i){current=i;let [y,t,d,img]=rows[i];document.getElementById('year').textContent=y;document.getElementById('title').textContent=t;document.getElementById('desc').textContent=d;document.getElementById('era').textContent=+y<2006?'The MetroStars era':+y<2013?'A changing identity':'Making history';let photo=document.getElementById('photo');photo.src=img;let low=false;document.body.dataset.era=+y<2006?'metro':'redbull';document.body.dataset.year=y;photo.classList.toggle('lowres',low);document.getElementById('assetnote').hidden=!low;let ex=document.getElementById('extra');ex.hidden=!extras[y];if(extras[y])ex.src=extras[y];document.getElementById('visual').classList.toggle('hasextra',!!extras[y]);buttons.forEach((b,j)=>{b.classList.toggle('active',i===j);b.setAttribute('aria-pressed',String(j===selected))});}show(selected);

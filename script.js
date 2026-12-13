@@ -8,7 +8,7 @@ const rows = [
   [
     "2000",
     "First Division Title",
-    "The MetroStars win their first Eastern Division title.",
+    "The MetroStars win their first MLS Eastern Division title.",
     "images/2000-milestone.webp"
   ],
   [
@@ -38,19 +38,19 @@ const rows = [
   [
     "2015",
     "Second Shield",
-    "The New York Red Bulls win their second Supporters' Shield",
+    "The New York Red Bulls win their second Supporters' Shield.",
     "images/2015-milestone.webp"
   ],
   [
     "2018",
     "Breaking Records",
-    "The Red Bulls win their third Supporters' Shield and set a record for highest points in a single season with 71 points.",
+    "The New York Red Bulls win their third Supporters' Shield and set a record for highest points in a single season with 71 points.",
     "images/2018-milestone.webp"
   ],
   [
     "2024",
     "Conference Champions",
-    "The Red Bulls become Eastern Conference champions, reaching their first MLS Cup final since 2008.",
+    "The New York Red Bulls become MLS Eastern Conference champions and make their first MLS Cup final since 2008.",
     "images/2024-milestone.webp"
   ],
   [
